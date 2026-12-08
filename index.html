@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>baraliz | Online Quiz System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">baral<span>iz</span></div>
+    <div class="header-tag">LEARN · PLAY · GROW</div>
+</header>
+
+<main class="container">
+
+<!-- Welcome page -->
+
+<section class="card" id="welcome">
+
+    <div class="welcome-top">✦ YOUR KNOWLEDGE JOURNEY STARTS HERE</div>
+
+    <h1 class="welcome-title">
+        Challenge your mind.<br>
+        <span>Discover more.</span>
+    </h1>
+
+    <p class="description">
+        Welcome to baraliz, your personal online quiz platform.
+        Test your knowledge, challenge yourself and discover
+        how much you really know.
+    </p>
+
+    <label class="input-label" for="studentName">
+        STUDENT NAME
+    </label>
+
+    <input type="text" id="studentName"
+    placeholder="Enter your full name">
+
+    <button class="btn" onclick="startQuiz()">
+        Start Your Quiz →
+    </button>
+
+    <div class="welcome-bottom">
+        <span>◷ 5 Minutes</span>
+        <span>✦ 10 Questions</span>
+        <span>✓ Instant Results</span>
+    </div>
+
+</section>
+
+<!-- Quiz page -->
+
+<section class="card hidden" id="quiz">
+
+    <div class="quiz-heading">
+        <div>
+            <div class="quiz-label">GENERAL KNOWLEDGE QUIZ</div>
+            <p style="font-size:12px;color:#927d70;margin-top:6px"
+            id="studentDisplay"></p>
+        </div>
+
+        <div class="timer" id="timer">◷ 05:00</div>
+    </div>
+
+    <div class="progress-info">
+        <span id="questionNumber">QUESTION 01 / 10</span>
+        <span id="progressPercent">10% COMPLETED</span>
+    </div>
+
+    <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <h2 class="question-title" id="question"></h2>
+
+    <div class="options" id="options"></div>
+
+    <div class="navigation">
+        <button class="btn secondary"
+        id="previousBtn" onclick="previousQuestion()">
+            ← Previous
+        </button>
+
+        <button class="btn" id="nextBtn"
+        onclick="nextQuestion()">
+            Next →
+        </button>
+
+        <button class="btn hidden" id="submitBtn"
+        onclick="submitQuiz()">
+            Finish Quiz ✓
+        </button>
+    </div>
+
+</section>
+
+<!-- Result page -->
+
+<section class="card result-card hidden" id="result">
+
+    <div class="result-icon">🏆</div>
+
+    <h2>Quiz Completed!</h2>
+
+    <p class="result-subtitle" id="resultName"></p>
+
+    <div class="score" id="score">0/10</div>
+
+    <p class="result-subtitle">Your final score</p>
+
+    <div class="result-details">
+        <div class="result-box">
+            <strong id="percentage">0%</strong>
+            <small>PERCENTAGE</small>
+        </div>
+
+        <div class="result-box">
+            <strong id="correctCount">0</strong>
+            <small>CORRECT</small>
+        </div>
+
+        <div class="result-box">
+            <strong id="wrongCount">0</strong>
+            <small>INCORRECT</small>
+        </div>
+    </div>
+
+    <div class="review" id="review"></div>
+
+    <button class="btn" onclick="location.reload()">
+        Try Again ↻
+    </button>
+
+</section>
+
+</main>
+
+
+
+
+<script src = "index.js">
+</script>
+
+</body>
+</html>
